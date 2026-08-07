@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>❤️ Feliz Dia dos Pais ❤️</title>
+
+<link rel="stylesheet" href="css/style.css">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+<!-- ESTRELAS -->
+
+<canvas id="stars"></canvas>
+
+<!-- FOLHAS -->
+
+<canvas id="leaves"></canvas>
+
+<!-- MÚSICA -->
+
+<audio id="bgMusic" loop>
+
+    <source src="assets/music/musica.mp3" type="audio/mpeg">
+
+</audio>
+
+<button id="musicButton">
+
+    ▶
+
+</button>
+
+<main>
+
+<!-- ========================================= -->
+<!-- HERO -->
+<!-- ========================================= -->
+
+<section id="hero">
+
+<div class="hero-container">
+
+<div class="hero-left">
+
+<span class="tag">
+
+FELIZ DIA DOS PAIS 💙
+
+</span>
+
+<h1>
+
+Meu Herói,
+
+Meu Pai.
+
+</h1>
+
+<p>
+
+Hoje quero agradecer por tudo que você fez por mim.
+
+Cada ensinamento, cada conselho e cada momento ao seu lado fizeram de mim quem eu sou.
+
+</p>
+
+<button data-scroll="#gallery">
+
+Começar homenagem ❤️
+
+</button>
+
+</div>
+
+<div class="hero-right">
+
+<img src="assets/imagens/foto1.jpg" class="photo photo1">
+
+<img src="assets/imagens/foto2.jpg" class="photo photo2">
+
+<img src="assets/imagens/foto3.jpg" class="photo photo3">
+
+</div>
+
+</div>
+
+</section>
+<!-- ========================================= -->
+<!-- GALERIA -->
+<!-- ========================================= -->
+
+<section id="gallery">
+
+    <div class="section-title">
+
+        <span>📸 NOSSAS LEMBRANÇAS</span>
+
+        <h2>Momentos que guardarei para sempre</h2>
+
+        <p>
+            Cada foto representa uma lembrança especial e um motivo para agradecer
+            por ter você como pai.
+        </p>
+
+    </div>
+
+    <div class="gallery-grid">
+
+        <img src="assets/imagens/foto1.jpg" class="gallery-item">
+        <img src="assets/imagens/foto2.jpg" class="gallery-item">
+        <img src="assets/imagens/foto3.jpg" class="gallery-item">
+        <img src="assets/imagens/foto4.jpg" class="gallery-item">
+        <img src="assets/imagens/foto5.jpg" class="gallery-item">
+        <img src="assets/imagens/foto6.jpg" class="gallery-item">
+        <img src="assets/imagens/foto7.jpg" class="gallery-item">
+        <img src="assets/imagens/foto8.jpg" class="gallery-item">
+        <img src="assets/imagens/foto9.jpg" class="gallery-item">
+        <img src="assets/imagens/foto10.jpg" class="gallery-item">
+        <img src="assets/imagens/foto11.jpg" class="gallery-item">
+        <img src="assets/imagens/foto12.jpg" class="gallery-item">
+
+    </div>
+
+</section>
+
+<!-- ========================================= -->
+<!-- CARTA -->
+<!-- ========================================= -->
+
+<section id="letter">
+
+    <div class="letter-card">
+
+        <span class="letter-icon">💙</span>
+
+        <h2>Uma carta para o melhor pai do mundo</h2>
+
+        <p id="typedLetter"></p>
+
+        <button data-scroll="#ending">
+
+            Ver mensagem final ❤️
+
+        </button>
+
+    </div>
+
+</section>
+
+<!-- ========================================= -->
+<!-- MENSAGEM FINAL -->
+<!-- ========================================= -->
+
+<section id="ending">
+
+    <canvas id="fireCanvas"></canvas>
+
+    <div class="ending-content">
+
+        <h2>
+
+            Feliz Dia dos Pais ❤️
+
+        </h2>
+
+        <p>
+
+            Obrigado por todo amor, dedicação e por nunca medir esforços para cuidar de mim.
+
+            Tenho muito orgulho de ser seu filho.
+
+            Que Deus continue abençoando sua vida com muita saúde, paz e felicidade.
+
+            Eu te amo!
+
+        </p>
+
+        <button onclick="location.reload()">
+
+            Ver novamente ❤️
+
+        </button>
+
+    </div>
+
+</section>
+<!-- ========================================= -->
+<!-- LIGHTBOX -->
+<!-- ========================================= -->
+
+<div id="lightbox">
+
+    <span id="closeLightbox">
+
+        ✕
+
+    </span>
+
+    <button class="lightbox-btn prev">
+
+        ❮
+
+    </button>
+
+    <img id="lightboxImg" src="" alt="Foto ampliada">
+
+    <button class="lightbox-btn next">
+
+        ❯
+
+    </button>
+
+</div>
+
+</main>
+
+<script src="js/app.js"></script>
+
+</body>
+
+</html>
